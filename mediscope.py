@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-import numpy as np
+import numpy as np 
 from prophet import Prophet
 import plotly.graph_objs as go
 import plotly.express as px
