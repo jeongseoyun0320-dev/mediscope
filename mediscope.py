@@ -22,7 +22,7 @@ st.set_page_config(
 # ---------------------------------------------------------
 # 1. 디자인 (CSS) - 깔끔한 화이트 & 브랜드 컬러 테마 적용
 # ---------------------------------------------------------
-st.markdown("""
+st.markdown(""" 
     <style>
     @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
     
