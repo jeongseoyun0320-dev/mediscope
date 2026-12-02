@@ -10,7 +10,7 @@ import re # 정규표현식 모듈 추가 (정렬용)
 from datetime import datetime, timedelta 
 
 # ---------------------------------------------------------
-# [필수] 앱 설정
+# [필수] 앱 설정 
 # ---------------------------------------------------------
 st.set_page_config(
     page_title="MediScope: AI 감염병 플랫폼",
