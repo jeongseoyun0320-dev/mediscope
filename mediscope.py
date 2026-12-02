@@ -17,7 +17,7 @@ st.set_page_config(
     page_icon="🏥",
     layout="wide",
     initial_sidebar_state="expanded"
-)
+) 
 
 # ---------------------------------------------------------
 # 1. 디자인 (CSS) - 깔끔한 화이트 & 브랜드 컬러 테마 적용
