@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 # ---------------------------------------------------------
 # [필수] 앱 설정 
 # ---------------------------------------------------------
-st.set_page_config(
+st.set_page_config( 
     page_title="MediScope: AI 감염병 플랫폼",
     page_icon="🏥",
     layout="wide",
