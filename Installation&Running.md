@@ -1,4 +1,4 @@
-⚙️ 설치 및 실행 방법 (Installation & Running)     
+⚙️ 설치 및 실행 방법 (Installation & Running)      
 1. 사전 요구사항 (Prerequisites)
 시스템에 Python 3.8 이상이 설치되어 있어야 합니다.
 
